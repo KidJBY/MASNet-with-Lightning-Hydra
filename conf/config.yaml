@@ -1,0 +1,25 @@
+defaults:
+  - _self_
+  - trainer: default
+  - model: masunet
+  - data: uwf_rhs
+  - optimizer: adamw
+  - scheduler: cosine
+  - callbacks: default
+  - override hydra/job_logging: colorlog
+  - override hydra/hydra_logging: colorlog
+
+seed: 42
+precision: 16
+work_dir: "results/${model.network}_${data.datasets}_${now:%Y-%m-%d_%H-%M-%S}"
+print_interval: 20
+val_interval: 5
+save_interval: 100
+threshold: 0.5
+
+logger:
+  save_dir: "${work_dir}"
+  name: "masnet"
+  version: "v1.3"
+
+

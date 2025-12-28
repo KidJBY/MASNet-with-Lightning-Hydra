@@ -1,0 +1,7 @@
+name: RMSprop
+lr: 1e-5
+momentum: 0
+alpha: 0.99
+eps: 1e-8
+centered: False
+weight_decay: 0

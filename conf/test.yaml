@@ -1,0 +1,19 @@
+defaults:
+  - _self_
+  - trainer: test
+  - model: masunet
+  - data: small_uwf_rhs
+
+
+work_dir: "/your/result/path/"
+
+checkpoint_path: "${work_dir}/your/checkpoint/path"
+
+precision: 16
+
+logger:
+  save_dir: "${work_dir}/test"
+  name: "masnet"
+  version: "v1.3"
+
+

@@ -1,0 +1,4 @@
+name: MultiStepLR
+milestones: [60, 120, 150]
+gamma: 0.1
+last_epoch: -1

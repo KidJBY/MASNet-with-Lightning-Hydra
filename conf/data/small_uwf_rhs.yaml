@@ -1,0 +1,9 @@
+datasets: Your_data_name
+data_path: "/your/dataset/path/"
+batch_size: 2
+num_workers: 0
+distributed: false
+
+
+
+
